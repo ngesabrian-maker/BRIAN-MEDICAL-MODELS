@@ -38,10 +38,17 @@
       "published": true
     },
     {
-  "id": "content-2026-11-30-01",
+      "id": "content-2026-11-30-01",
+      "type": "content-updates",
+      "title": "Best Wishes in Your Examinations 🎓",
+      "body": "Wishing you all the very best in your examinations this week! 📚 Stay focused, remain confident, manage your time wisely, and give every paper your best. May your hard work and preparation translate into excellent results. All the best, and success to you all! 💪🌟",
+      "published": true
+    },
+    {
+  "id": "content-2026-12-01-01",
   "type": "content-updates",
-  "title": "Best Wishes in Your Examinations 🎓",
-  "body": "Wishing you all the very best in your examinations this week! 📚 Stay focused, remain confident, manage your time wisely, and give every paper your best. May your hard work and preparation translate into excellent results. All the best, and success to you all! 💪🌟",
+  "title": "🌍 World AIDS Day – 1 December",
+  "body": "Today we commemorate World AIDS Day. Let us promote HIV awareness, testing, prevention and treatment while standing against stigma and discrimination. Together, we can work towards an AIDS-free generation. ❤️",
   "published": true
 }
   ]
