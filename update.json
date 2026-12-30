@@ -10,9 +10,9 @@
     "downloadUrl": "https://github.com/ngesabrian-maker/BRIAN-MEDICAL-MODELS/releases/download/V0.0.1/BRIAN-NOTES_0.0.204_x64-setup.exe"
   },
   "models": {
-    "version": "V0.0.2",
-    "downloadUrl": "https://github.com/ngesabrian-maker/BRIAN-MEDICAL-MODELS/releases/download/V0.0.1/models.0.0.2.zip",
-    "sha256": "sha256:e0afe3850107f10b42819faf7f0d24518e4ef2a9f01936a2081d5f5b242b5482"
+    "version": "V0.0.3",
+    "downloadUrl": "https://github.com/ngesabrian-maker/BRIAN-MEDICAL-MODELS/releases/download/V0.0.1/models.0.0.3.zip",
+    "sha256": "sha256:93932d825a253b4d64dd6557c37514048cbb9cd6a19ff8929983bfca3e09c763"
   },
   "releaseUrl": "https://github.com/ngesabrian-maker/BRIAN-MEDICAL-MODELS/releases/tag/V0.0.1"
 }
